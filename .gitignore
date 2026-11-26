@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated datasets; preserve data/raw/.
+data/
+
+# Figures and plots
+reports/figures/
+
+# Model checkpoints and serialized model artifacts.
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.keras
+*.h5
+*.joblib
+*.pkl
+
+.env
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
